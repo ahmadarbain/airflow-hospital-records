@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+.env
+.ipynb_checkpoints/
+.vscode/
+logs/
+output/
+airflow/logs/
+*.csv
+*.xlsx
+*.zip
